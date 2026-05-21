@@ -1,0 +1,64 @@
+# Diabetes Progression Prediction using Linear Regression
+
+## Project Overview
+This project predicts diabetes disease progression using Linear Regression and the sklearn diabetes dataset.
+
+The model learns relationships between medical features and disease progression scores.
+
+---
+
+## Dataset
+Diabetes Dataset from sklearn.
+
+Features include:
+- BMI
+- Blood Pressure
+- Age
+- Blood Measurements (s1-s6)
+
+Target:
+- Disease progression score
+
+---
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+---
+
+## Machine Learning Workflow
+1. Data Loading
+2. Feature & Target Selection
+3. Train-Test Split
+4. Model Training
+5. Prediction
+6. Evaluation
+7. Visualization
+
+---
+
+## Model Used
+Linear Regression
+
+Reason:
+Used for predicting continuous target values and understanding feature influence.
+
+---
+
+## Results
+- MAE: 42.79
+- MSE: 2900.19
+- R² Score: 0.45
+
+---
+
+## Key Learnings
+- Linear Regression
+- Feature Weights
+- Regression Metrics
+- Medical Dataset Analysis
+- Prediction Visualization
+- Model Interpretation
